@@ -1,4 +1,4 @@
-#TODO
+# TODO
 
 1. Add salary module: calculate how much is left after expenses, total salary added through the year, and savings.
 
