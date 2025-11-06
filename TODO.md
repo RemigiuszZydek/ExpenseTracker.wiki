@@ -1,5 +1,11 @@
-# TODO
- salary, how much is left, total salary added through year, savings, after this add tests. Start tests when doing salary then do expenses tests. At the end update Readme. After all of this work, start doing crpyto part. Same as expenses add crypto invest list, check current price from some API, save data and try to do AI that predicts price. 
+#TODO
 
+1.Add salary module: calculate how much is left after expenses, total salary added through the year, and savings.
 
-##  Start work with branches and issues
+2.After that, add tests — start with salary tests, then expense tests.
+
+3.When tests are done, update README.
+
+4.After finishing all that, start working on the crypto part — same as expenses: add crypto invest list, check current prices from an API, save data, and try adding AI to predict prices.
+
+5.Start working with branches and issues.
